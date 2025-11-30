@@ -1,0 +1,18 @@
+img {
+    width: 400px;
+    border: 2px solid rgb(141, 167, 175);
+}
+body {
+    background-color: rgb(222, 220, 220);
+    font-family: Arial;
+}
+.red {
+    color: rgb(202, 173, 151);
+}
+.big_font {
+    font-size: 32px;
+}
+#SpecialStyle{
+    background-color: blanchedalmond;
+    border: 2px solid silver;
+}
